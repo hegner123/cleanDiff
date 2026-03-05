@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "cleanDiff": {
+      "command": "cleanDiff"
+    }
+  }
+}
